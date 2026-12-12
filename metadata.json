@@ -1,0 +1,6 @@
+{
+  "name": "beIN Live",
+  "description": "مشاهدة قنوات كرة القدم بي ان سبورت بث مباشر بجودات متعددة وسرعة عالية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
